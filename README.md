@@ -21,11 +21,3 @@ This package contains model-specific ARISE WCE notebooks and a shared helper mod
 - `OVERALL = 0.5*AGENTIC + 0.5*TASK`.
 
 The W2 grounding and W4 verification scores are notebook-compatible proxies unless you later provide expert finding annotations and NLI translation fidelity.
-
-## Colab Setup
-
-Copy the whole folder to:
-
-`/content/drive/MyDrive/Crohns_Dataset/DataCrohnIPI/arise_wce_notebooks`
-
-The notebooks expect `wce_clean_common.py` to be in that folder.
