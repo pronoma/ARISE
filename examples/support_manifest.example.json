@@ -1,0 +1,12 @@
+[
+  {
+    "image_path": "../data/images/example_normal.jpg",
+    "label": "N",
+    "frame": "example_normal.jpg"
+  },
+  {
+    "image_path": "../data/images/example_pathological.jpg",
+    "label": "P",
+    "frame": "example_pathological.jpg"
+  }
+]
